@@ -1,7 +1,11 @@
 # Installation
 Do not forget to install ffmpeg and to add it to your PATH.
 #### Windows
-<p><a href="https://www.geeksforgeeks.org/how-to-install-ffmpeg-on-windows/#" target="_blank">https://www.geeksforgeeks.org/how-to-install-ffmpeg-on-windows/#</p>
+<p><a href="https://www.geeksforgeeks.org/how-to-install-ffmpeg-on-windows/#">https://www.geeksforgeeks.org/how-to-install-ffmpeg-on-windows/#</p>
+#### Linux 
+<p><a href="https://www.geeksforgeeks.org/how-to-install-ffmpeg-in-linux/">https://www.geeksforgeeks.org/how-to-install-ffmpeg-in-linux/</p>
+#### Mac
+<p><a href="https://www.geeksforgeeks.org/how-to-install-ffmpeg-on-windows/">https://www.geeksforgeeks.org/how-to-install-ffmpeg-on-windows/</p>
 
 #### Install with PIP
 ```
