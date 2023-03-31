@@ -16,15 +16,6 @@ pip3 install -r "path/to/requirements.txt"
 ```
 
 
-#### Install from the github repo
-```
-pip3 install git+https://github.com/mcworkaholic/scdl-mcworkaholic
-```
-Update:
-```
-pip3 install git+https://github.com/mcworkaholic/scdl-mcworkaholic --upgrade
-```
-
 ### Authentication
 
 * Find your OAuth token by visiting SoundCloud after logging in and watching any of the browsers requests to the SoundCloud API, the token will be under the `Authorization` header of any of these requests
