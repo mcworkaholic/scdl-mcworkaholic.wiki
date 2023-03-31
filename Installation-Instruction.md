@@ -9,37 +9,20 @@ Do not forget to install ffmpeg and to add it to your PATH.
 #### Mac
 <p><a href="https://www.geeksforgeeks.org/how-to-install-ffmpeg-on-windows/">https://www.geeksforgeeks.org/how-to-install-ffmpeg-on-windows/</p>
 
-#### Install with PIP
+
+#### Install  dependencies with PIP
 ```
-pip3 install scdl
+pip3 install -r "path/to/requirements.txt"
 ```
-Update:
-```
-pip3 install scdl --upgrade
-```
+
 
 #### Install from the github repo
 ```
-pip3 install git+https://github.com/flyingrub/scdl
+pip3 install git+https://github.com/mcworkaholic/scdl-mcworkaholic
 ```
 Update:
 ```
 pip3 install git+https://github.com/flyingrub/scdl --upgrade
-```
-
-
-### Using OS Specific package manager
-#### Arch Linux
-
-```
-yay -S soundcloud-dl-git
-```
-
-#### Gentoo
-
-```
-layman -fa glicOne
-sudo emerge -av net-misc/scdl
 ```
 
 ### Authentication
